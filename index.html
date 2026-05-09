@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ghost Emocional traduz mensagens de WhatsApp, e-mail e chats em sinais emocionais prováveis, com foco em contexto e comunicação saudável."
+    />
+    <title>Ghost Emocional Translator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="brand" href="#top" aria-label="Ghost Emocional Translator">
+          <span class="brand__icon" aria-hidden="true">👻</span>
+          <span>Ghost Emocional</span>
+        </a>
+        <a class="nav__link" href="#analisador">Testar agora</a>
+      </nav>
+
+      <section class="hero__content" id="top">
+        <div class="hero__copy">
+          <p class="eyebrow">Tradutor de sentimentos por mensagem</p>
+          <h1>Entenda o clima emocional antes que uma conversa vire conflito.</h1>
+          <p class="hero__lead">
+            Cole mensagens de WhatsApp, e-mail ou chat corporativo e receba uma leitura racional do sentimento mais provável, sinais de risco e uma sugestão de resposta empática.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#analisador">Analisar mensagem</a>
+            <a class="button button--ghost" href="#como-funciona">Como funciona</a>
+          </div>
+        </div>
+        <aside class="insight-card" aria-label="Resumo do produto">
+          <span class="insight-card__tag">IA assistiva</span>
+          <h2>Menos ruído, mais contexto.</h2>
+          <p>
+            O app não acusa, não julga e não substitui diálogo: ele organiza pistas emocionais para ajudar pessoas e empresas a conversarem melhor.
+          </p>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="analyzer" id="analisador" aria-labelledby="analyzer-title">
+        <div class="section-heading">
+          <p class="eyebrow">Demonstração funcional</p>
+          <h2 id="analyzer-title">Cole uma conversa e veja a tradução emocional</h2>
+          <p>
+            Esta versão roda no navegador e usa sinais linguísticos simples em português para estimar o tom. Em produção, ela pode ser conectada a um modelo de IA com consentimento e política de privacidade.
+          </p>
+        </div>
+
+        <div class="workspace">
+          <form class="message-form" id="message-form">
+            <label for="message-input">Mensagem ou trecho da conversa</label>
+            <textarea
+              id="message-input"
+              name="message"
+              rows="12"
+              placeholder="Ex.: Entendi, mas fiquei frustrado porque combinamos outro prazo e ninguém avisou. Podemos alinhar isso hoje?"
+              required
+            ></textarea>
+            <div class="form-actions">
+              <button class="button button--primary" type="submit">Traduzir sentimento</button>
+              <button class="button button--secondary" type="button" id="sample-button">Usar exemplo</button>
+            </div>
+            <p class="privacy-note">
+              Dica: remova nomes, telefones, e-mails e dados sensíveis antes de analisar conversas reais.
+            </p>
+          </form>
+
+          <section class="result-panel" aria-live="polite" aria-labelledby="result-title">
+            <h3 id="result-title">Leitura emocional provável</h3>
+            <div class="empty-state" id="empty-state">
+              <span aria-hidden="true">💬</span>
+              <p>O resultado aparecerá aqui depois da análise.</p>
+            </div>
+            <div class="result" id="result" hidden>
+              <div class="sentiment-badge" id="sentiment-badge">Neutro</div>
+              <div class="confidence">
+                <span>Confiança estimada</span>
+                <strong id="confidence-value">0%</strong>
+              </div>
+              <div class="meter" aria-hidden="true">
+                <span id="confidence-bar"></span>
+              </div>
+              <dl class="result-grid">
+                <div>
+                  <dt>Resumo racional</dt>
+                  <dd id="rational-summary"></dd>
+                </div>
+                <div>
+                  <dt>Sinais encontrados</dt>
+                  <dd id="signals-list"></dd>
+                </div>
+                <div>
+                  <dt>Risco de atrito</dt>
+                  <dd id="risk-level"></dd>
+                </div>
+                <div>
+                  <dt>Resposta sugerida</dt>
+                  <dd id="reply-suggestion"></dd>
+                </div>
+              </dl>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="features" id="como-funciona" aria-labelledby="features-title">
+        <div class="section-heading">
+          <p class="eyebrow">Como funciona</p>
+          <h2 id="features-title">Um copiloto para conversas difíceis</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span aria-hidden="true">🧭</span>
+            <h3>Classifica o tom</h3>
+            <p>Identifica indícios de frustração, alegria, urgência, tristeza, ansiedade, defensividade ou neutralidade.</p>
+          </article>
+          <article class="feature-card">
+            <span aria-hidden="true">🧠</span>
+            <h3>Explica a razão</h3>
+            <p>Mostra quais palavras e padrões sustentam a leitura, evitando interpretações mágicas ou absolutas.</p>
+          </article>
+          <article class="feature-card">
+            <span aria-hidden="true">🤝</span>
+            <h3>Reduz conflito</h3>
+            <p>Sugere respostas com validação emocional, alinhamento de expectativa e convite para resolver o problema.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Ghost Emocional Translator — análise assistiva, não diagnóstico psicológico.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
