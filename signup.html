@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Crie sua conta no Ghost Emocional Translator." />
+    <title>Sign up | Ghost Emocional</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page page--auth">
+    <div class="ambient ambient--two" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Voltar para a homepage">
+        <span class="brand__mark" aria-hidden="true">👻</span>
+        <span>Ghost Emocional</span>
+      </a>
+      <nav class="auth-nav" aria-label="Navegação de autenticação">
+        <a class="button button--ghost button--small" href="index.html">Home</a>
+        <a class="button button--primary button--small" href="login.html">Log in</a>
+      </nav>
+    </header>
+
+    <main class="auth-shell auth-shell--wide">
+      <section class="auth-card auth-card--wide reveal" aria-labelledby="signup-title">
+        <p class="eyebrow">Crie seu acesso</p>
+        <h1 id="signup-title">Sign up</h1>
+        <p class="auth-copy">Cadastre seus dados e escolha se quer usar Google, Apple ou apenas email e senha.</p>
+
+        <form class="auth-form auth-form--grid" action="app.html">
+          <div class="field">
+            <label for="full-name">Nome completo</label>
+            <input id="full-name" name="name" type="text" autocomplete="name" placeholder="Seu nome" required />
+          </div>
+
+          <div class="field">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" autocomplete="username" placeholder="@seuusuario" required />
+          </div>
+
+          <div class="field">
+            <label for="signup-email">Email</label>
+            <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com" required />
+          </div>
+
+          <div class="field">
+            <label for="signup-password">Senha</label>
+            <input id="signup-password" name="password" type="password" autocomplete="new-password" placeholder="Crie uma senha segura" required />
+          </div>
+
+          <fieldset class="social-choice">
+            <legend>Como deseja entrar?</legend>
+            <label>
+              <input type="radio" name="provider" value="google" />
+              Continuar com Google
+            </label>
+            <label>
+              <input type="radio" name="provider" value="apple" />
+              Continuar com Apple
+            </label>
+            <label>
+              <input type="radio" name="provider" value="none" checked />
+              Não usar login social
+            </label>
+          </fieldset>
+
+          <label class="check-label auth-form__full" for="terms">
+            <input id="terms" name="terms" type="checkbox" required />
+            Aceito usar o app com consentimento, privacidade e sem vigilância indevida de pessoas.
+          </label>
+
+          <button class="button button--primary button--full auth-form__full" type="submit">Criar conta e acessar</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="ui.js"></script>
+  </body>
+</html>
