@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="App Ghost Emocional para traduzir sentimentos prováveis em mensagens." />
+    <title>App | Ghost Emocional</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page page--app">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Ghost Emocional Translator">
+        <span class="brand__mark" aria-hidden="true">👻</span>
+        <span>Ghost Emocional</span>
+      </a>
+      <nav class="auth-nav" aria-label="Conta">
+        <a class="button button--ghost button--small" href="index.html">Sair</a>
+      </nav>
+    </header>
+
+    <main class="app-shell">
+      <section class="analyzer" id="analisador" aria-labelledby="analyzer-title">
+        <div class="section-heading">
+          <p class="eyebrow">Painel do app</p>
+          <h1 id="analyzer-title">Cole uma conversa e veja a tradução emocional</h1>
+          <p>
+            Esta versão usa sinais linguísticos simples em português para estimar o tom. Em produção, ela pode ser conectada a um modelo de IA com consentimento e política de privacidade.
+          </p>
+        </div>
+
+        <div class="workspace">
+          <form class="message-form" id="message-form">
+            <label for="message-input">Mensagem ou trecho da conversa</label>
+            <textarea
+              id="message-input"
+              name="message"
+              rows="12"
+              placeholder="Ex.: Entendi, mas fiquei frustrado porque combinamos outro prazo e ninguém avisou. Podemos alinhar isso hoje?"
+              required
+            ></textarea>
+            <div class="form-actions">
+              <button class="button button--primary" type="submit">Traduzir sentimento</button>
+              <button class="button button--outline" type="button" id="sample-button">Usar exemplo</button>
+            </div>
+            <p class="privacy-note">
+              Dica: remova nomes, telefones, e-mails e dados sensíveis antes de analisar conversas reais.
+            </p>
+          </form>
+
+          <section class="result-panel" aria-live="polite" aria-labelledby="result-title">
+            <h2 id="result-title">Leitura emocional provável</h2>
+            <div class="empty-state" id="empty-state">
+              <span aria-hidden="true">💬</span>
+              <p>O resultado aparecerá aqui depois da análise.</p>
+            </div>
+            <div class="result" id="result" hidden>
+              <div class="sentiment-badge" id="sentiment-badge">Neutro</div>
+              <div class="confidence">
+                <span>Confiança estimada</span>
+                <strong id="confidence-value">0%</strong>
+              </div>
+              <div class="meter" aria-hidden="true">
+                <span id="confidence-bar"></span>
+              </div>
+              <dl class="result-grid">
+                <div>
+                  <dt>Resumo racional</dt>
+                  <dd id="rational-summary"></dd>
+                </div>
+                <div>
+                  <dt>Sinais encontrados</dt>
+                  <dd id="signals-list"></dd>
+                </div>
+                <div>
+                  <dt>Risco de atrito</dt>
+                  <dd id="risk-level"></dd>
+                </div>
+                <div>
+                  <dt>Resposta sugerida</dt>
+                  <dd id="reply-suggestion"></dd>
+                </div>
+              </dl>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+    <script src="ui.js"></script>
+  </body>
+</html>

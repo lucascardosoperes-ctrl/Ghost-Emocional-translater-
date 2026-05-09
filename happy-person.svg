@@ -1,0 +1,51 @@
+<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Pessoa feliz segurando um celular</title>
+  <desc id="desc">Ilustração em cores quentes de uma pessoa sorrindo enquanto conversa pelo celular.</desc>
+  <defs>
+    <linearGradient id="skin" x1="255" y1="145" x2="451" y2="394" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD0A6"/>
+      <stop offset="1" stop-color="#E88A5B"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="179" y1="353" x2="548" y2="666" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD166"/>
+      <stop offset="0.47" stop-color="#FF8A2A"/>
+      <stop offset="1" stop-color="#FF5F1F"/>
+    </linearGradient>
+    <filter id="shadow" x="98" y="64" width="524" height="624" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <circle cx="360" cy="360" r="304" fill="#120C08"/>
+  <circle cx="360" cy="360" r="274" fill="#1D1209" stroke="#FFCB74" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M105 470C143 424 180 426 206 350C235 265 319 229 414 259C503 287 524 352 578 392C633 433 601 562 488 606C375 650 256 619 170 585C118 564 76 506 105 470Z" fill="#FF8A2A" fill-opacity="0.16"/>
+
+  <g filter="url(#shadow)">
+    <path d="M179 642C191 514 250 438 359 438C469 438 532 518 548 642H179Z" fill="url(#shirt)"/>
+    <path d="M256 476C283 449 317 436 359 436C403 436 439 451 466 480C448 530 412 560 359 560C307 560 273 532 256 476Z" fill="#FFF1D6" fill-opacity="0.34"/>
+
+    <path d="M259 280C239 293 224 319 224 350C224 392 257 424 298 424H421C461 424 495 392 495 350C495 307 463 273 421 273H310C291 273 274 275 259 280Z" fill="#2A150B"/>
+    <path d="M283 256C287 178 337 127 408 135C480 144 518 207 509 286C500 365 444 421 373 412C302 403 279 335 283 256Z" fill="url(#skin)"/>
+    <path d="M286 282C255 272 231 289 227 319C223 349 244 371 278 371L286 282Z" fill="#E88A5B"/>
+    <path d="M506 289C534 282 554 300 554 328C554 356 532 376 500 371L506 289Z" fill="#E88A5B"/>
+
+    <path d="M272 266C283 185 343 130 423 147C484 160 515 210 511 277C474 272 434 249 413 210C394 247 344 274 272 266Z" fill="#2A150B"/>
+    <path d="M323 317C331 308 343 309 351 318" stroke="#2A150B" stroke-width="10" stroke-linecap="round"/>
+    <path d="M428 317C437 308 449 309 456 318" stroke="#2A150B" stroke-width="10" stroke-linecap="round"/>
+    <path d="M352 363C371 384 407 385 427 363" stroke="#8B351E" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="309" cy="354" r="18" fill="#FF7A76" fill-opacity="0.35"/>
+    <circle cx="471" cy="354" r="18" fill="#FF7A76" fill-opacity="0.35"/>
+
+    <path d="M230 554C186 526 162 485 176 455C186 434 207 432 227 448C260 474 278 508 301 546L230 554Z" fill="url(#skin)"/>
+    <path d="M506 552C554 527 580 487 567 456C558 434 536 431 515 446C480 471 459 505 436 544L506 552Z" fill="url(#skin)"/>
+
+    <rect x="439" y="414" width="104" height="166" rx="24" fill="#120C08" stroke="#FFF1D6" stroke-opacity="0.35" stroke-width="5" transform="rotate(9 439 414)"/>
+    <rect x="461" y="443" width="64" height="92" rx="14" fill="#FFD166" fill-opacity="0.95" transform="rotate(9 461 443)"/>
+    <circle cx="485" cy="558" r="8" fill="#FFF1D6"/>
+  </g>
+
+  <path d="M154 238C175 200 208 172 251 154" stroke="#FFD166" stroke-width="15" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path d="M559 226C533 191 500 168 461 155" stroke="#FF8A2A" stroke-width="15" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path d="M142 306C118 300 101 286 91 264" stroke="#FF6B6B" stroke-width="13" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M578 319C604 310 622 294 632 270" stroke="#FFD166" stroke-width="13" stroke-linecap="round" stroke-opacity="0.85"/>
+</svg>
